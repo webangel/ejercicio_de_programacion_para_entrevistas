@@ -7,7 +7,6 @@ public class Ejercicio01 {
             throw new IllegalArgumentException(
                     "El array no puede ser nulo");
         }
-
         int sumar = 0;
 
         for (int numero : numeros) {
